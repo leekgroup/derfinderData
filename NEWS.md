@@ -9,14 +9,16 @@ from `biocthis` version 1.25.24, keeping the lines specific to `derfinderData`.
 `BiocCheck` steps that R-universe runs for Bioconductor packages. The `README`
 now has two R-universe badges: one for the Bioconductor R-universe checks at
 <https://bioc.r-universe.dev/derfinderData> and one for the results of this workflow.
+* The `URL` field of `DESCRIPTION` and `_pkgdown.yml` now include the URL of
+the documentation website, as `pkgdown::check_pkgdown()` requires.
 
-# derfinderPlot 2.5.3
+# derfinderData 2.5.3
 
 SIGNIFICANT USER-VISIBLE CHANGES
 
 * Now using BiocStyle for the vignette.
 
-# derfinderPlot 2.5.1
+# derfinderData 2.5.1
 
 SIGNIFICANT USER-VISIBLE CHANGES
 

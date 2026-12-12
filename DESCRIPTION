@@ -23,7 +23,8 @@ Description: Processed 22 samples from BrainSpan keeping only the
         format and is used for examples in other packages.
 License: Artistic-2.0
 LazyData: true
-URL: https://github.com/leekgroup/derfinderData
+URL: https://github.com/leekgroup/derfinderData,
+    https://leekgroup.github.io/derfinderData/
 BugReports: https://github.com/leekgroup/derfinderData/issues
 biocViews: ExperimentData, Homo_sapiens_Data, RNASeqData
 Encoding: UTF-8

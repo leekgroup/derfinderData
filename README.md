@@ -6,7 +6,7 @@
 <!-- badges: start -->
 
 [![Lifecycle:
-stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://www.tidyverse.org/lifecycle/#stable)
+stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![Bioc release
 status](http://www.bioconductor.org/shields/build/release/data-experiment/derfinderData.svg)](https://bioconductor.org/checkResults/release/data-experiment-LATEST/derfinderData)
 [![Bioc devel
@@ -14,7 +14,7 @@ status](http://www.bioconductor.org/shields/build/devel/data-experiment/derfinde
 [![R-universe
 checks](https://bioc.r-universe.dev/derfinderData/badges/checks)](https://bioc.r-universe.dev/derfinderData)
 [![Bioc downloads
-rank](https://bioconductor.org/shields/downloads/release/derfinderData.svg)](http://bioconductor.org/packages/stats/bioc/derfinderData/)
+rank](https://bioconductor.org/shields/downloads/release/derfinderData.svg)](http://bioconductor.org/packages/stats/data-experiment/derfinderData/)
 [![Bioc
 support](https://bioconductor.org/shields/posts/derfinderData.svg)](https://support.bioconductor.org/tag/derfinderData)
 [![Bioc last
