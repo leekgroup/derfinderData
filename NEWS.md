@@ -1,3 +1,10 @@
+# derfinderData 2.32.2
+
+SIGNIFICANT USER-VISIBLE CHANGES
+
+* Added Nicholas J. Eagles (@Nick-Eagles) as a contributor (`ctb`). Nick
+helps maintain `derfinderData`.
+
 # derfinderData 2.32.1
 
 * This release version now has the same code as the development version
